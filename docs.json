@@ -1,9 +1,9 @@
 {
     "$schema": "https://mintlify.com/docs.json",
     "colors": {
-        "dark": "#15803D",
-        "light": "#07C983",
-        "primary": "#16A34A"
+        "dark": "#000000",
+        "light": "#8E8E8E",
+        "primary": "#313131"
     },
     "favicon": {
       "light": "/images/app-icon.svg",
@@ -161,5 +161,8 @@
     },
     "fonts": {
       "family": "Inter"
+    },
+    "appearance": {
+      "default": "light"
     }
 }
