@@ -5,7 +5,10 @@
         "light": "#07C983",
         "primary": "#16A34A"
     },
-    "favicon": "/images/desifounder.svg",
+    "favicon": {
+      "light": "/images/app-icon.svg",
+      "dark": "/images/app-icon.svg"
+    },
     "footer": {
         "socials": {
             "linkedin": "https://in.linkedin.com/company/desifounder",
@@ -17,8 +20,8 @@
         }
     },
     "logo": {
-        "dark": "/logo/logo.png",
-        "light": "/logo/logo.png"
+        "dark": "/images/app-icon.svg",
+        "light": "/images/app-icon.svg"
     },
     "name": "Desi Founder Help",
     "navbar": {
@@ -155,5 +158,8 @@
         "vscode"
       ],
       "display": "header"
+    },
+    "fonts": {
+      "family": "Inter"
     }
 }
